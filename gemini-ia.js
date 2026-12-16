@@ -1,4 +1,4 @@
-const apiKey = 'REMOVED_SECRET'
+const apiKey = process.env.GEMINI_API_KEY
 /**
  * Chame a API do Gemini usando o fetch nativo do Node.js
  * @param {string} userPrompt - O texto capturado pela Alexa
